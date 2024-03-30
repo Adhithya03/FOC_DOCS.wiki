@@ -1,36 +1,18 @@
 ## Table of Contents
 
-Text documentation as well as companion videos.
+### Hardware Interrupts
+- [HW_Interrupts](HW_Interrupt)
 
+### Serial Communication
+- [Serial Receive](Serial_Recieve)
 
-1. [HW_Interrupts (Hardware interrupts)](HW_Interrupt)
+### Motor Control
+- [Speed Control](Speed_Control) [[Video]](https://www.youtube.com/watch?v=PswRQxYvgiM)
+- [Current Control](Current_Control) [[Part 1]](https://www.youtube.com/watch?v=KXif78y2-aQ) [[Part 2]](https://www.youtube.com/watch?v=CtHzKilTjRg)
+- [Inverter and Motor](Inverter_and_Motor)
 
+### ePWM Module
+- [ePWM Module](ePWM_module) [[Video]](https://www.youtube.com/watch?v=olRpPg9VADo)
 
-2. [Serial Recieve](Serial_Recieve)
-
-
-3. [Speed Control](Speed_Control)
-
-[video](https://www.youtube.com/watch?v=PswRQxYvgiM)
-
-
-4. [Current Control](Current_Control)
-
-[Part 1 video](https://www.youtube.com/watch?v=KXif78y2-aQ)
-
-[Part 2 video](https://www.youtube.com/watch?v=CtHzKilTjRg)
-
-5. [Inverter and Motor](Inverter_and_Motor)
-
-## Working with ePWM module
-
-[ePWM module](ePWM_module)
-
-**Video**:
-
-[ePWM module video](https://www.youtube.com/watch?v=olRpPg9VADo)
-
-
-## PCB Design
-
-[PCB Design](PCB_Design)
+### PCB Design
+- [PCB Design](PCB_Design)
