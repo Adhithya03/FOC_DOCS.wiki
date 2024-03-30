@@ -2,16 +2,12 @@
 
 Text documentation as well as companion videos.
 
----
 
 1. [HW_Interrupts (Hardware interrupts)](HW_Interrupt)
-
----
 
 
 2. [Serial Recieve](Serial_Recieve)
 
----
 
 3. [Speed Control](Speed_Control)
 
@@ -19,7 +15,6 @@ Text documentation as well as companion videos.
 
 Speed Control: [Speed Control (youtube.com)](https://www.youtube.com/watch?v=PswRQxYvgiM)
 
----
 
 4. [Current Control](Current_Control)
 
@@ -29,7 +24,6 @@ Speed Control: [Speed Control (youtube.com)](https://www.youtube.com/watch?v=Psw
 
 [Current Control Part 2 (youtube.com)](https://www.youtube.com/watch?v=CtHzKilTjRg)
 
----
 
 
 5. [Inverter and Motor](Inverter_and_Motor)
@@ -43,7 +37,6 @@ Speed Control: [Speed Control (youtube.com)](https://www.youtube.com/watch?v=Psw
 
 [ePWM module (youtube.com)](https://www.youtube.com/watch?v=olRpPg9VADo)
 
----
 
 ## PCB Design
 
