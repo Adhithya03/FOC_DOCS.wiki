@@ -6,4 +6,4 @@ My aim is to document the process of implementing a sensorless Field Oriented Co
 
 ## Table of Contents
 
-1. [HW_Interrupts (Hardware interrupts)](./HW_Interrupt/HW_Interrupt.md)
+1. [HW_Interrupts (Hardware interrupts)](HW_Interrupt)
