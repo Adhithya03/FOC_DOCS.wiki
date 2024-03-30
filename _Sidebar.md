@@ -11,23 +11,16 @@ Text documentation as well as companion videos.
 
 3. [Speed Control](Speed_Control)
 
-**Videos:**
-
-Speed Control: [Speed Control (youtube.com)](https://www.youtube.com/watch?v=PswRQxYvgiM)
+[video](https://www.youtube.com/watch?v=PswRQxYvgiM)
 
 
 4. [Current Control](Current_Control)
 
-**Videos:**
+[Part 1 video](https://www.youtube.com/watch?v=KXif78y2-aQ)
 
-[Current Control Part 1 (youtube.com)](https://www.youtube.com/watch?v=KXif78y2-aQ)
-
-[Current Control Part 2 (youtube.com)](https://www.youtube.com/watch?v=CtHzKilTjRg)
-
-
+[Part 2 video](https://www.youtube.com/watch?v=CtHzKilTjRg)
 
 5. [Inverter and Motor](Inverter_and_Motor)
-
 
 ## Working with ePWM module
 
@@ -35,7 +28,7 @@ Speed Control: [Speed Control (youtube.com)](https://www.youtube.com/watch?v=Psw
 
 **Video**:
 
-[ePWM module (youtube.com)](https://www.youtube.com/watch?v=olRpPg9VADo)
+[ePWM module video](https://www.youtube.com/watch?v=olRpPg9VADo)
 
 
 ## PCB Design
